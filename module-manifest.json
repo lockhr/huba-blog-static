@@ -199,12 +199,12 @@
     "file": "assets/memory-25-BCeXW1xw.webp",
     "src": ".generated/universe/thumbs/memory-25.webp"
   },
-  "_AppFooter-!~{00c}~.js": {
+  "_AppFooter-!~{00f}~.js": {
     "file": "assets/AppFooter-OboN0d6s.css",
-    "src": "_AppFooter-!~{00c}~.js"
+    "src": "_AppFooter-!~{00f}~.js"
   },
-  "_AppFooter-DqGdoiFh.js": {
-    "file": "assets/AppFooter-DqGdoiFh.js",
+  "_AppFooter-DaO2M7ka.js": {
+    "file": "assets/AppFooter-DaO2M7ka.js",
     "name": "AppFooter",
     "imports": [
       "index.html"
@@ -221,6 +221,32 @@
     "file": "assets/liquid-glass-CuDciSUj.js",
     "name": "liquid-glass"
   },
+  "_meshopt_decoder.module--hbrg1ri.js": {
+    "file": "assets/meshopt_decoder.module--hbrg1ri.js",
+    "name": "meshopt_decoder.module",
+    "imports": [
+      "_three.module-CTibYH27.js",
+      "_three-core-arOvLHe9.js"
+    ]
+  },
+  "_nebula-DHWoL1ki.js": {
+    "file": "assets/nebula-DHWoL1ki.js",
+    "name": "nebula",
+    "imports": [
+      "_three-core-arOvLHe9.js"
+    ]
+  },
+  "_three-core-arOvLHe9.js": {
+    "file": "assets/three-core-arOvLHe9.js",
+    "name": "three-core"
+  },
+  "_three.module-CTibYH27.js": {
+    "file": "assets/three.module-CTibYH27.js",
+    "name": "three.module",
+    "imports": [
+      "_three-core-arOvLHe9.js"
+    ]
+  },
   "dist/images/cover-blur.jpg": {
     "file": "assets/cover-blur-DSfybBKP.jpg",
     "src": "dist/images/cover-blur.jpg"
@@ -230,7 +256,7 @@
     "src": "dist/images/cover.jpg"
   },
   "index.html": {
-    "file": "assets/index-DaRM2b4_.js",
+    "file": "assets/index-DGtAjrCr.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -245,11 +271,13 @@
       "src/views/ProjectsPage.vue",
       "src/views/GardenPage.vue",
       "src/views/UniversePage.vue",
+      "src/views/StudioPage.vue",
+      "src/views/AppleFilmPage.vue",
       "src/views/NotFoundPage.vue",
       "src/utils/wallpaperPreview.js"
     ],
     "css": [
-      "assets/index-CD53ko_9.css"
+      "assets/index-CFmMxhPw.css"
     ],
     "assets": [
       "assets/lxgwwenkaiscreen-subset-4-PatS3YHh.woff2",
@@ -741,11 +769,79 @@
     "file": "assets/lxgwwenkaiscreen-subset-99-ZUQZGVgH.woff2",
     "src": "node_modules/lxgw-wenkai-screen-webfont/files/lxgwwenkaiscreen-subset-99.woff2"
   },
+  "src/features/coding-cat/huba-cat.glb": {
+    "file": "assets/huba-cat-RdzL33ME.glb",
+    "src": "src/features/coding-cat/huba-cat.glb"
+  },
+  "src/features/coding-cat/huba-cat.webp": {
+    "file": "assets/huba-cat-C9qsEjoG.webp",
+    "src": "src/features/coding-cat/huba-cat.webp"
+  },
+  "src/features/coding-cat/viewer.js": {
+    "file": "assets/viewer-CIf7-Ah4.js",
+    "name": "viewer",
+    "src": "src/features/coding-cat/viewer.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_three.module-CTibYH27.js",
+      "_meshopt_decoder.module--hbrg1ri.js",
+      "_three-core-arOvLHe9.js"
+    ],
+    "assets": [
+      "assets/huba-cat-RdzL33ME.glb"
+    ]
+  },
+  "src/features/studio/dusk.png": {
+    "file": "assets/dusk-Dkd1SOx7.png",
+    "src": "src/features/studio/dusk.png"
+  },
+  "src/features/studio/editor.png": {
+    "file": "assets/editor-CnGnhDqm.png",
+    "src": "src/features/studio/editor.png"
+  },
+  "src/features/studio/irradiance.webp": {
+    "file": "assets/irradiance-ClI8bYJj.webp",
+    "src": "src/features/studio/irradiance.webp"
+  },
+  "src/features/studio/night.webp": {
+    "file": "assets/night-CV8FR4Od.webp",
+    "src": "src/features/studio/night.webp"
+  },
+  "src/features/studio/scene.js": {
+    "file": "assets/scene-B8YoX663.js",
+    "name": "scene",
+    "src": "src/features/studio/scene.js",
+    "isDynamicEntry": true,
+    "imports": [
+      "_three.module-CTibYH27.js",
+      "_meshopt_decoder.module--hbrg1ri.js",
+      "index.html",
+      "_nebula-DHWoL1ki.js",
+      "_three-core-arOvLHe9.js",
+      "_http-client-DcNlVx-A.js",
+      "_liquid-glass-CuDciSUj.js"
+    ],
+    "assets": [
+      "assets/studio-BVpozr4w.glb",
+      "assets/irradiance-ClI8bYJj.webp",
+      "assets/editor-CnGnhDqm.png",
+      "assets/dusk-Dkd1SOx7.png"
+    ]
+  },
+  "src/features/studio/studio.glb": {
+    "file": "assets/studio-BVpozr4w.glb",
+    "src": "src/features/studio/studio.glb"
+  },
   "src/features/universe/scene/index.js": {
-    "file": "assets/index-BiivoLP_.js",
+    "file": "assets/index-C6zhf0nR.js",
     "name": "index",
     "src": "src/features/universe/scene/index.js",
-    "isDynamicEntry": true
+    "isDynamicEntry": true,
+    "imports": [
+      "_three.module-CTibYH27.js",
+      "_nebula-DHWoL1ki.js",
+      "_three-core-arOvLHe9.js"
+    ]
   },
   "src/utils/wallpaperPreview.js": {
     "file": "assets/wallpaperPreview-DCQ61cOX.js",
@@ -754,13 +850,13 @@
     "isDynamicEntry": true
   },
   "src/views/AboutPage.vue": {
-    "file": "assets/AboutPage-PD5cTmu8.js",
+    "file": "assets/AboutPage-C-j1oe-0.js",
     "name": "AboutPage",
     "src": "src/views/AboutPage.vue",
     "isDynamicEntry": true,
     "imports": [
       "index.html",
-      "_AppFooter-DqGdoiFh.js",
+      "_AppFooter-DaO2M7ka.js",
       "_http-client-DcNlVx-A.js",
       "_liquid-glass-CuDciSUj.js"
     ],
@@ -768,14 +864,28 @@
       "assets/AboutPage-Diroyj9Q.css"
     ]
   },
+  "src/views/AppleFilmPage.vue": {
+    "file": "assets/AppleFilmPage-DhyzPAkP.js",
+    "name": "AppleFilmPage",
+    "src": "src/views/AppleFilmPage.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html",
+      "_http-client-DcNlVx-A.js",
+      "_liquid-glass-CuDciSUj.js"
+    ],
+    "css": [
+      "assets/AppleFilmPage-N7avmg7J.css"
+    ]
+  },
   "src/views/ArchivePage.vue": {
-    "file": "assets/ArchivePage-B_rDIgsY.js",
+    "file": "assets/ArchivePage-DBcC7Ord.js",
     "name": "ArchivePage",
     "src": "src/views/ArchivePage.vue",
     "isDynamicEntry": true,
     "imports": [
       "index.html",
-      "_AppFooter-DqGdoiFh.js",
+      "_AppFooter-DaO2M7ka.js",
       "_http-client-DcNlVx-A.js",
       "_liquid-glass-CuDciSUj.js"
     ],
@@ -784,12 +894,12 @@
     ]
   },
   "src/views/GardenPage.vue": {
-    "file": "assets/GardenPage-BtTD_8rU.js",
+    "file": "assets/GardenPage-n0Cxtzvv.js",
     "name": "GardenPage",
     "src": "src/views/GardenPage.vue",
     "isDynamicEntry": true,
     "imports": [
-      "_AppFooter-DqGdoiFh.js",
+      "_AppFooter-DaO2M7ka.js",
       "index.html",
       "_http-client-DcNlVx-A.js",
       "_liquid-glass-CuDciSUj.js"
@@ -799,13 +909,13 @@
     ]
   },
   "src/views/LearningPage.vue": {
-    "file": "assets/LearningPage-YVBw0jhn.js",
+    "file": "assets/LearningPage-DeZIbAH5.js",
     "name": "LearningPage",
     "src": "src/views/LearningPage.vue",
     "isDynamicEntry": true,
     "imports": [
       "index.html",
-      "_AppFooter-DqGdoiFh.js",
+      "_AppFooter-DaO2M7ka.js",
       "_http-client-DcNlVx-A.js",
       "_liquid-glass-CuDciSUj.js"
     ],
@@ -814,7 +924,7 @@
     ]
   },
   "src/views/NotFoundPage.vue": {
-    "file": "assets/NotFoundPage-DFaesfrq.js",
+    "file": "assets/NotFoundPage-yF9-Hajj.js",
     "name": "NotFoundPage",
     "src": "src/views/NotFoundPage.vue",
     "isDynamicEntry": true,
@@ -828,22 +938,48 @@
     ]
   },
   "src/views/ProjectsPage.vue": {
-    "file": "assets/ProjectsPage-kn_Tn1-Q.js",
+    "file": "assets/ProjectsPage-77S6vpxT.js",
     "name": "ProjectsPage",
     "src": "src/views/ProjectsPage.vue",
     "isDynamicEntry": true,
     "imports": [
       "index.html",
-      "_AppFooter-DqGdoiFh.js",
+      "_AppFooter-DaO2M7ka.js",
       "_http-client-DcNlVx-A.js",
       "_liquid-glass-CuDciSUj.js"
     ],
+    "dynamicImports": [
+      "src/features/coding-cat/viewer.js"
+    ],
     "css": [
-      "assets/ProjectsPage-Br18ce3j.css"
+      "assets/ProjectsPage-Cm5i1YHz.css"
+    ],
+    "assets": [
+      "assets/huba-cat-C9qsEjoG.webp"
+    ]
+  },
+  "src/views/StudioPage.vue": {
+    "file": "assets/StudioPage-Br79nvEp.js",
+    "name": "StudioPage",
+    "src": "src/views/StudioPage.vue",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html",
+      "_http-client-DcNlVx-A.js",
+      "_liquid-glass-CuDciSUj.js"
+    ],
+    "dynamicImports": [
+      "src/features/studio/scene.js"
+    ],
+    "css": [
+      "assets/StudioPage-CWw_FLX_.css"
+    ],
+    "assets": [
+      "assets/night-CV8FR4Od.webp"
     ]
   },
   "src/views/UniversePage.vue": {
-    "file": "assets/UniversePage-CidPHA-p.js",
+    "file": "assets/UniversePage-DoTa2FlS.js",
     "name": "UniversePage",
     "src": "src/views/UniversePage.vue",
     "isDynamicEntry": true,

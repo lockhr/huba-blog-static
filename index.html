@@ -9,7 +9,7 @@
         var path = location.hash.indexOf('#/') === 0 ? location.hash.slice(1) : location.pathname;
         var ios = /iPhone|iPad|iPod/.test(navigator.userAgent)
           || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-        var excluded = /(?:^|\/)(?:admin|universe)(?:\/|$)/.test(path.split(/[?#]/)[0]);
+        var excluded = /(?:^|\/)(?:admin|universe|studio|apple)(?:\/|$)/.test(path.split(/[?#]/)[0]);
         var native = !query.has('safariEdge') || query.get('safariEdge') === 'native';
         document.documentElement.dataset.safariEdge = ios && native
           && !excluded && query.get('mobileCover') !== '1' && !query.has('wallpaperPreview')
@@ -117,7 +117,8 @@
         var forceWelcome = /[?&]welcome=1/.test(qs);
         var skipWelcome = /[?&]nowelcome=1/.test(qs) || root.dataset.mobileCover === 'active';
         var route = location.hash.indexOf('#/') === 0 ? location.hash.slice(1).split(/[?#]/)[0] : location.pathname;
-        if (/(?:^|\/)universe\/?$/.test(route)) root.classList.add('universe-mode');
+        var immersive = /(?:^|\/)(universe|studio|apple)\/?$/.exec(route);
+        if (immersive) root.classList.add(immersive[1] + '-mode');
         var homePath = '/huba-blog-static/'.replace(/\/$/, '') || '/';
         var isHome = route === '/' || route.replace(/\/$/, '') === homePath;
         skipWelcome = skipWelcome || !isHome;
@@ -142,9 +143,11 @@
         }
       })();
     </script>
-    <style id="universe-first-paint">
+    <style id="immersive-first-paint">
       html.universe-mode, html.universe-mode body { background: #02050d !important; overflow: hidden; }
-      html.universe-mode #wallpaper-root, html.universe-mode .chrome-tint { visibility: hidden; }
+      html.studio-mode, html.studio-mode body { background: #101722 !important; overflow: hidden; }
+      html.apple-mode, html.apple-mode body { background: #08090b !important; overflow: hidden; }
+      html:is(.universe-mode, .studio-mode, .apple-mode) :is(#wallpaper-root, .chrome-tint) { visibility: hidden; }
     </style>
 
     <style>
@@ -500,10 +503,10 @@
         z-index: 1;
       }
     </style>
-    <script type="module" crossorigin src="/huba-blog-static/assets/index-DaRM2b4_.js"></script>
+    <script type="module" crossorigin src="/huba-blog-static/assets/index-DGtAjrCr.js"></script>
     <link rel="modulepreload" crossorigin href="/huba-blog-static/assets/http-client-DcNlVx-A.js">
     <link rel="modulepreload" crossorigin href="/huba-blog-static/assets/liquid-glass-CuDciSUj.js">
-    <link rel="stylesheet" crossorigin href="/huba-blog-static/assets/index-CD53ko_9.css">
+    <link rel="stylesheet" crossorigin href="/huba-blog-static/assets/index-CFmMxhPw.css">
   </head>
   <body>
     <!-- SVG 滤镜 — iOS 26 液态玻璃：feTurbulence 由 JS 实时驱动 -->
