@@ -203,8 +203,8 @@
     "file": "assets/AppFooter-OboN0d6s.css",
     "src": "_AppFooter-!~{00f}~.js"
   },
-  "_AppFooter-BLb8COxm.js": {
-    "file": "assets/AppFooter-BLb8COxm.js",
+  "_AppFooter-Cbfv-sBv.js": {
+    "file": "assets/AppFooter-Cbfv-sBv.js",
     "name": "AppFooter",
     "imports": [
       "index.html"
@@ -256,7 +256,7 @@
     "src": "dist/images/cover.jpg"
   },
   "index.html": {
-    "file": "assets/index-CbApCly5.js",
+    "file": "assets/index-BpXkk_F9.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
@@ -800,7 +800,7 @@
     "src": "src/features/studio/night.webp"
   },
   "src/features/studio/scene.js": {
-    "file": "assets/scene-KeK3j5dq.js",
+    "file": "assets/scene-7UKjK8o2.js",
     "name": "scene",
     "src": "src/features/studio/scene.js",
     "isDynamicEntry": true,
@@ -840,13 +840,13 @@
     "isDynamicEntry": true
   },
   "src/views/AboutPage.vue": {
-    "file": "assets/AboutPage-DiwBWa42.js",
+    "file": "assets/AboutPage-iz1wPVNJ.js",
     "name": "AboutPage",
     "src": "src/views/AboutPage.vue",
     "isDynamicEntry": true,
     "imports": [
       "index.html",
-      "_AppFooter-BLb8COxm.js",
+      "_AppFooter-Cbfv-sBv.js",
       "_http-client-DcNlVx-A.js",
       "_liquid-glass-CuDciSUj.js"
     ],
@@ -855,7 +855,7 @@
     ]
   },
   "src/views/AppleFilmPage.vue": {
-    "file": "assets/AppleFilmPage-DvyQhJen.js",
+    "file": "assets/AppleFilmPage-Cu4AxCbY.js",
     "name": "AppleFilmPage",
     "src": "src/views/AppleFilmPage.vue",
     "isDynamicEntry": true,
@@ -869,13 +869,13 @@
     ]
   },
   "src/views/ArchivePage.vue": {
-    "file": "assets/ArchivePage-Bd14sezl.js",
+    "file": "assets/ArchivePage-B-8k2N5G.js",
     "name": "ArchivePage",
     "src": "src/views/ArchivePage.vue",
     "isDynamicEntry": true,
     "imports": [
       "index.html",
-      "_AppFooter-BLb8COxm.js",
+      "_AppFooter-Cbfv-sBv.js",
       "_http-client-DcNlVx-A.js",
       "_liquid-glass-CuDciSUj.js"
     ],
@@ -884,12 +884,12 @@
     ]
   },
   "src/views/GardenPage.vue": {
-    "file": "assets/GardenPage-BCYdcW2C.js",
+    "file": "assets/GardenPage-I_WPq4lD.js",
     "name": "GardenPage",
     "src": "src/views/GardenPage.vue",
     "isDynamicEntry": true,
     "imports": [
-      "_AppFooter-BLb8COxm.js",
+      "_AppFooter-Cbfv-sBv.js",
       "index.html",
       "_http-client-DcNlVx-A.js",
       "_liquid-glass-CuDciSUj.js"
@@ -899,13 +899,13 @@
     ]
   },
   "src/views/LearningPage.vue": {
-    "file": "assets/LearningPage-Cv7EDtFe.js",
+    "file": "assets/LearningPage-Cz_9fIP6.js",
     "name": "LearningPage",
     "src": "src/views/LearningPage.vue",
     "isDynamicEntry": true,
     "imports": [
       "index.html",
-      "_AppFooter-BLb8COxm.js",
+      "_AppFooter-Cbfv-sBv.js",
       "_http-client-DcNlVx-A.js",
       "_liquid-glass-CuDciSUj.js"
     ],
@@ -914,7 +914,7 @@
     ]
   },
   "src/views/NotFoundPage.vue": {
-    "file": "assets/NotFoundPage-C2z0lcfq.js",
+    "file": "assets/NotFoundPage-CBWwiTmG.js",
     "name": "NotFoundPage",
     "src": "src/views/NotFoundPage.vue",
     "isDynamicEntry": true,
@@ -928,13 +928,13 @@
     ]
   },
   "src/views/ProjectsPage.vue": {
-    "file": "assets/ProjectsPage-DgylbDfl.js",
+    "file": "assets/ProjectsPage-CqyFh9zZ.js",
     "name": "ProjectsPage",
     "src": "src/views/ProjectsPage.vue",
     "isDynamicEntry": true,
     "imports": [
       "index.html",
-      "_AppFooter-BLb8COxm.js",
+      "_AppFooter-Cbfv-sBv.js",
       "_http-client-DcNlVx-A.js",
       "_liquid-glass-CuDciSUj.js"
     ],
@@ -949,7 +949,7 @@
     ]
   },
   "src/views/StudioPage.vue": {
-    "file": "assets/StudioPage-DOQusBmS.js",
+    "file": "assets/StudioPage-B-T1HREa.js",
     "name": "StudioPage",
     "src": "src/views/StudioPage.vue",
     "isDynamicEntry": true,
@@ -962,14 +962,14 @@
       "src/features/studio/scene.js"
     ],
     "css": [
-      "assets/StudioPage-CEXkGzrE.css"
+      "assets/StudioPage-DySY5p-p.css"
     ],
     "assets": [
       "assets/night-DmtIeldD.webp"
     ]
   },
   "src/views/UniversePage.vue": {
-    "file": "assets/UniversePage-U3i45ZXo.js",
+    "file": "assets/UniversePage-D8RgJvGw.js",
     "name": "UniversePage",
     "src": "src/views/UniversePage.vue",
     "isDynamicEntry": true,
